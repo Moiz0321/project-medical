@@ -1,0 +1,5 @@
+gradio
+kagglehub
+numpy
+pandas
+scikit-learn
